@@ -1,7 +1,7 @@
 {
-  "serverVersionCode": 6,
-  "serverVersionName": "1.5",
-  "agentVersionCode": 6,
-  "agentVersionName": "1.5",
-  "notes": "Запрос GPS с включением геолокации одним касанием и понятной причиной при неудаче."
+  "serverVersionCode": 8,
+  "serverVersionName": "1.7",
+  "agentVersionCode": 8,
+  "agentVersionName": "1.7",
+  "notes": "Окно включения GPS всплывает само; работа в фоне; доступ поверх окон."
 }
