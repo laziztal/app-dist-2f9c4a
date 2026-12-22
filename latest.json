@@ -1,0 +1,7 @@
+{
+  "serverVersionCode": 2,
+  "serverVersionName": "1.1",
+  "agentVersionCode": 2,
+  "agentVersionName": "1.1",
+  "notes": "Номер под именем контакта, кнопка «Обновить», тихие скриншоты по разрешению, экономия GPS, автообновление через облако."
+}
