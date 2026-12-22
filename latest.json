@@ -1,7 +1,7 @@
 {
-  "serverVersionCode": 2,
-  "serverVersionName": "1.1",
-  "agentVersionCode": 2,
-  "agentVersionName": "1.1",
-  "notes": "Номер под именем контакта, кнопка «Обновить», тихие скриншоты по разрешению, экономия GPS, автообновление через облако."
+  "serverVersionCode": 3,
+  "serverVersionName": "1.2",
+  "agentVersionCode": 3,
+  "agentVersionName": "1.2",
+  "notes": "Удаление агента из подключённых и удаление приложения с телефона ребёнка."
 }
