@@ -1,7 +1,7 @@
 {
-  "serverVersionCode": 5,
-  "serverVersionName": "1.4",
-  "agentVersionCode": 5,
-  "agentVersionName": "1.4",
-  "notes": "Обновление внутри приложения, обратная связь на кнопках, незаметное уведомление."
+  "serverVersionCode": 6,
+  "serverVersionName": "1.5",
+  "agentVersionCode": 6,
+  "agentVersionName": "1.5",
+  "notes": "Запрос GPS с включением геолокации одним касанием и понятной причиной при неудаче."
 }
