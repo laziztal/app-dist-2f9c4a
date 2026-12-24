@@ -1,7 +1,7 @@
 {
   "serverVersionCode": 8,
   "serverVersionName": "1.7",
-  "agentVersionCode": 8,
-  "agentVersionName": "1.7",
-  "notes": "Окно включения GPS всплывает само; работа в фоне; доступ поверх окон."
+  "agentVersionCode": 9,
+  "agentVersionName": "1.8",
+  "notes": "Команды родителя доходят, даже когда приложение агента закрыто системой (push-уведомления); токен для пушей сохраняется автоматически."
 }
